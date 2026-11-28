@@ -204,12 +204,7 @@ ForensiCheck is an educational prototype intended to demonstrate evidence integr
 Future development will focus on improving evidence management, introducing cryptographically signed manifests, implementing chain-of-custody documentation, and developing a graphical investigation interface.
 
 ## Author
-
-**Muhammed Nidal N**
-
-Computer Science & Design | Cybersecurity Enthusiast
-
-GitHub: [@Irregular-luck](https://github.com/Irregular-luck)
+**Irregular-Luck**
 
 ---
 
