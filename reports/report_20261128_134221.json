@@ -1,0 +1,14 @@
+{
+    "project": "ForensiCheck",
+    "generated_at": "2026-11-28T13:42:21.875678+00:00",
+    "results": [
+        {
+            "filename": "images.jpg",
+            "status": "UNCHANGED"
+        },
+        {
+            "filename": "tes.txt",
+            "status": "UNCHANGED"
+        }
+    ]
+}

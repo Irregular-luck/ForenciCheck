@@ -1,0 +1,20 @@
+{
+    "project": "ForensiCheck",
+    "algorithm": "SHA-256",
+    "created_at": "2026-11-28T13:42:12.522200+00:00",
+    "evidence_count": 2,
+    "files": [
+        {
+            "filename": "images.jpg",
+            "size_bytes": 74939,
+            "modified_time": "2026-11-28T13:39:43.703413+00:00",
+            "sha256": "69f3a1e3bc1f6d4ed905d193e798eeb7e94cacd3012bd99196c914dc342336a5"
+        },
+        {
+            "filename": "tes.txt",
+            "size_bytes": 31,
+            "modified_time": "2026-11-28T13:40:24.521455+00:00",
+            "sha256": "2d8f5295eed945e809e9b14d695aefa5bb0da492186c0bcae4b6922ea35b06bd"
+        }
+    ]
+}
